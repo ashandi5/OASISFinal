@@ -1,0 +1,94 @@
+{
+  "project": {
+    "name": "OASIS Hybrid Data Center Cooling Study",
+    "location": "Phoenix, Arizona",
+    "note": "All values are editable engineering assumptions for comparative screening."
+  },
+  "simulation": {
+    "duration_s": 86400.0,
+    "time_step_s": 30.0,
+    "initial_it_temperature_c": 35.0,
+    "initial_local_temperature_c": 28.0,
+    "initial_sink_temperature_c": 36.0,
+    "initial_room_temperature_c": 23.0,
+    "maximum_it_temperature_c": 85.0
+  },
+  "site": {
+    "rack_count": 20,
+    "rated_heat_per_rack_w": 50000.0,
+    "fixed_other_power_w": 40000.0
+  },
+  "economics": {
+    "electricity_usd_per_kwh": 0.11,
+    "water_usd_per_m3": 2.0,
+    "grid_kg_co2e_per_kwh": 0.386
+  },
+  "profiles": {
+    "rack_load_fraction": [[0, 0.45], [21600, 0.65], [32400, 0.90], [61200, 0.70], [75600, 0.50]],
+    "ambient_temperature_c": [[0, 31.0], [21600, 35.0], [36000, 43.0], [54000, 46.0], [72000, 39.0]],
+    "room_supply_temperature_c": [[0, 22.0]],
+    "heat_rejection_capacity_fraction": [[0, 1.0]]
+  },
+  "models": {
+    "air": {
+      "display_name": "Conventional Air Cooling",
+      "description": "CRAC-style room air cooling used as the baseline.",
+      "local_capture_fraction": 0.05,
+      "it_capacitance_j_per_k": 3000000.0,
+      "local_capacitance_j_per_k": 5000000.0,
+      "sink_capacitance_j_per_k": 20000000.0,
+      "room_capacitance_j_per_k": 18000000.0,
+      "chip_effective_conductance_w_per_k": 36000.0,
+      "local_to_sink_conductance_w_per_k": 40000.0,
+      "sink_to_ambient_conductance_w_per_k": 90000.0,
+      "heat_rejection_reference_temperature_c": 32.0,
+      "room_cooling_conductance_w_per_k": 80000.0,
+      "maximum_heat_rejection_w": 1400000.0,
+      "facility_cooling_cop": 3.2,
+      "room_cooling_cop": 3.0,
+      "auxiliary_power_fraction_of_it": 0.070,
+      "ups_efficiency": 0.96,
+      "water_l_per_kwh_heat_rejected": 1.50
+    },
+    "direct_chip": {
+      "display_name": "Direct-to-Chip Liquid Cooling",
+      "description": "Cold plates remove most processor heat; residual heat is handled by room air.",
+      "local_capture_fraction": 0.82,
+      "it_capacitance_j_per_k": 3000000.0,
+      "local_capacitance_j_per_k": 6500000.0,
+      "sink_capacitance_j_per_k": 22000000.0,
+      "room_capacitance_j_per_k": 18000000.0,
+      "chip_effective_conductance_w_per_k": 95000.0,
+      "local_to_sink_conductance_w_per_k": 125000.0,
+      "sink_to_ambient_conductance_w_per_k": 105000.0,
+      "heat_rejection_reference_temperature_c": 30.0,
+      "room_cooling_conductance_w_per_k": 50000.0,
+      "maximum_heat_rejection_w": 1400000.0,
+      "facility_cooling_cop": 6.0,
+      "room_cooling_cop": 4.0,
+      "auxiliary_power_fraction_of_it": 0.022,
+      "ups_efficiency": 0.97,
+      "water_l_per_kwh_heat_rejected": 0.25
+    },
+    "hybrid": {
+      "display_name": "OASIS Hybrid: Direct-to-Chip + Immersion",
+      "description": "Cold plates target processors while immersion fluid captures heat from the remaining server components.",
+      "local_capture_fraction": 0.98,
+      "it_capacitance_j_per_k": 3000000.0,
+      "local_capacitance_j_per_k": 9000000.0,
+      "sink_capacitance_j_per_k": 24000000.0,
+      "room_capacitance_j_per_k": 18000000.0,
+      "chip_effective_conductance_w_per_k": 155000.0,
+      "local_to_sink_conductance_w_per_k": 175000.0,
+      "sink_to_ambient_conductance_w_per_k": 120000.0,
+      "heat_rejection_reference_temperature_c": 28.0,
+      "room_cooling_conductance_w_per_k": 30000.0,
+      "maximum_heat_rejection_w": 1400000.0,
+      "facility_cooling_cop": 7.5,
+      "room_cooling_cop": 5.0,
+      "auxiliary_power_fraction_of_it": 0.028,
+      "ups_efficiency": 0.97,
+      "water_l_per_kwh_heat_rejected": 0.05
+    }
+  }
+}

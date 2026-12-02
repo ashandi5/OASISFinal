@@ -1,0 +1,31 @@
+{
+  "rk4_analytical_error": 3.669602677280892e-10,
+  "models": {
+    "air": {
+      "rk4_step_halving_peak_error_c": 3.552713678800501e-14,
+      "energy_closure_relative_error": 6.471330811218006e-06,
+      "all_temperatures_finite": true,
+      "temperatures_within_screening_bounds": true,
+      "below_85c_design_limit": true,
+      "validation_passed": true
+    },
+    "direct_chip": {
+      "rk4_step_halving_peak_error_c": 4.973799150320701e-14,
+      "energy_closure_relative_error": 3.284686530676247e-06,
+      "all_temperatures_finite": true,
+      "temperatures_within_screening_bounds": true,
+      "below_85c_design_limit": true,
+      "validation_passed": true
+    },
+    "hybrid": {
+      "rk4_step_halving_peak_error_c": 5.684341886080802e-14,
+      "energy_closure_relative_error": 1.8735756133370478e-05,
+      "all_temperatures_finite": true,
+      "temperatures_within_screening_bounds": true,
+      "below_85c_design_limit": true,
+      "validation_passed": true
+    }
+  },
+  "overall_validation_passed": true,
+  "scope_note": "Numerical and internal-physics validation only. Experimental and CFD validation remain outside the current no-build project scope."
+}

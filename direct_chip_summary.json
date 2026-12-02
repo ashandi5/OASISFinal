@@ -1,0 +1,17 @@
+{
+  "model": "direct_chip",
+  "display_name": "Direct-to-Chip Liquid Cooling",
+  "local_capture_fraction": 0.82,
+  "peak_it_temperature_c": 49.22159278195486,
+  "peak_room_temperature_c": 25.23999999999998,
+  "average_it_load_kw": 672.9253472222223,
+  "annual_it_energy_kwh": 5894826.041666667,
+  "annual_cooling_energy_kwh": 1199708.3981202666,
+  "annual_facility_energy_kwh": 7627248.647261258,
+  "annual_water_l": 1472618.3357109162,
+  "annual_operating_cost_usd": 841942.5878701602,
+  "annual_carbon_kg_co2e": 2944117.977842846,
+  "pue": 1.2938886734484156,
+  "safe_temperature": true,
+  "assumption_note": "Screening-model output using editable assumptions; not measured prototype data."
+}

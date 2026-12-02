@@ -1,0 +1,13 @@
+model,component,energy_mwh_per_year
+Air,IT compute,5894.826041666667
+Air,UPS loss,245.61775173611156
+Air,Cooling,2369.2895450597794
+Air,Other facility,350.4
+Direct-to-chip,IT compute,5894.826041666667
+Direct-to-chip,UPS loss,182.3142074742275
+Direct-to-chip,Cooling,1199.7083981202666
+Direct-to-chip,Other facility,350.4
+OASIS hybrid,IT compute,5894.826041666667
+OASIS hybrid,UPS loss,182.3142074742275
+OASIS hybrid,Cooling,959.4658255755096
+OASIS hybrid,Other facility,350.4

@@ -1,0 +1,17 @@
+{
+  "model": "hybrid",
+  "display_name": "OASIS Hybrid: Direct-to-Chip + Immersion",
+  "local_capture_fraction": 0.98,
+  "peak_it_temperature_c": 45.8406516129032,
+  "peak_room_temperature_c": 23.0,
+  "average_it_load_kw": 672.9253472222223,
+  "annual_it_energy_kwh": 5894826.041666667,
+  "annual_cooling_energy_kwh": 959465.8255755096,
+  "annual_facility_energy_kwh": 7387006.074716519,
+  "annual_water_l": 294926.66576948774,
+  "annual_operating_cost_usd": 813160.5215503561,
+  "annual_carbon_kg_co2e": 2851384.3448405764,
+  "pue": 1.2531338537392975,
+  "safe_temperature": true,
+  "assumption_note": "Screening-model output using editable assumptions; not measured prototype data."
+}
